@@ -1,4 +1,4 @@
-# Databricks Job Cluster Quota Check
+# Databricks Job Clusters Quota Check
 
 This repository contains a Databricks notebook that helps identify job clusters that were configured to autoscale, but could not add the expected number of workers because of Azure quota or capacity limits.
 
