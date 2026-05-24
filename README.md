@@ -6,7 +6,7 @@ The main symptom is a job run that completes successfully, but takes much longer
 
 ## Notebook
 
-[Cluster Job Upsize Failures Analysis](Cluster Job Upsize Failures Analysis.ipynb)
+[Cluster Job Upsize Failures Analysis](Cluster%20Job%20Upsize%20Failures%20Analysis.ipynb)
 
 The notebook  checks job cluster event logs from the current workspace, and reports clusters where scale-up attempts failed or where the actual worker count stayed below the expected autoscaling configuration.
 
